@@ -1,0 +1,11 @@
+program:
+a=input("enter your name:")
+print(a)
+
+input:
+SURIYA
+
+output:
+SURIYA
+  
+  
